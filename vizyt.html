@@ -1,0 +1,704 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Візит · ОНХМ</title>
+    <meta
+      name="description"
+      content="Візит до Одеського національного художнього музею: години роботи, квитки, адреса вул. Софіївська 5а."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;700;800&family=Manrope:wght@400;500;600;700;800&family=Lora:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --paper: #f3eee4;
+        --paper2: #eae2d3;
+        --card: #fbf8f2;
+        --ink: #1b1813;
+        --muted: #6f6a60;
+        --marine: #16302b;
+        --marine2: #1f3f37;
+        --terra: #bf5a33;
+        --terradeep: #9c4426;
+        --gold: #b6904e;
+        --line: #d6cdbc;
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: "Manrope", sans-serif;
+        color: var(--ink);
+        background: var(--paper);
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+      }
+      h1,
+      h2,
+      h3 {
+        font-family: "Unbounded", sans-serif;
+        font-weight: 800;
+        line-height: 1.05;
+        letter-spacing: -0.01em;
+      }
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+      .wrap {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 48px;
+      }
+      .eyebrow {
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        color: var(--terra);
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .eyebrow span {
+        width: 22px;
+        height: 1.5px;
+        background: var(--terra);
+        display: inline-block;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 13px 26px;
+        background: var(--terra);
+        color: #fff;
+        font-weight: 700;
+        font-size: 14px;
+        border: none;
+        border-radius: 2px;
+        cursor: pointer;
+      }
+      .btn.light {
+        background: transparent;
+        border: 1.5px solid var(--ink);
+        color: var(--ink);
+      }
+      .btn.ghost {
+        background: transparent;
+        border: 1.5px solid #6f8079;
+        color: #fff;
+      }
+      /* ribbon + nav */
+      .ribbon {
+        background: var(--ink);
+        color: #e7dfc9;
+        font-size: 12.5px;
+        padding: 8px 0;
+      }
+      .ribbon .wrap {
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+        align-items: center;
+      }
+      .ribbon a {
+        color: var(--gold);
+        font-weight: 700;
+        white-space: nowrap;
+      }
+      nav {
+        background: var(--paper);
+        border-bottom: 1px solid var(--line);
+        position: sticky;
+        top: 0;
+        z-index: 50;
+      }
+      nav .wrap {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        height: 74px;
+      }
+      .brand {
+        display: flex;
+        align-items: baseline;
+        gap: 12px;
+      }
+      .brand b {
+        font-family: "Unbounded";
+        font-weight: 800;
+        font-size: 22px;
+        letter-spacing: 1px;
+      }
+      .brand span {
+        font-size: 11px;
+        letter-spacing: 2px;
+        color: var(--muted);
+        font-weight: 600;
+      }
+      .links {
+        display: flex;
+        gap: 30px;
+        align-items: center;
+      }
+      .links a {
+        font-size: 15px;
+        font-weight: 500;
+      }
+      .links a.active {
+        color: var(--terra);
+        font-weight: 700;
+      }
+      .links .btn {
+        margin-left: 8px;
+      }
+      /* hero */
+      .hero {
+        background: var(--marine);
+        color: #fff;
+        padding: 96px 0 84px;
+      }
+      .hero h1 {
+        font-size: 54px;
+        max-width: 14ch;
+      }
+      .hero .tag {
+        font-family: "Lora", serif;
+        font-size: 22px;
+        color: #d9e0db;
+        margin-top: 18px;
+        max-width: 34ch;
+      }
+      .hero .cta {
+        display: flex;
+        gap: 14px;
+        margin-top: 34px;
+        flex-wrap: wrap;
+      }
+      .hero .small {
+        margin-top: 30px;
+        font-size: 13px;
+        color: #8fa39b;
+        letter-spacing: 0.5px;
+      }
+      /* sections */
+      section {
+        padding: 84px 0;
+      }
+      .sec-head {
+        max-width: 60ch;
+      }
+      .sec-head h2 {
+        font-size: 38px;
+        margin-top: 14px;
+      }
+      .sec-head p {
+        margin-top: 16px;
+        color: #3a352d;
+        font-size: 16.5px;
+      }
+      .grid2 {
+        display: grid;
+        grid-template-columns: 1.05fr 0.95fr;
+        gap: 56px;
+        align-items: center;
+      }
+      .prose p {
+        margin-top: 16px;
+        color: #3a352d;
+        font-size: 16px;
+      }
+      .framecard {
+        background: var(--marine);
+        min-height: 420px;
+        border-radius: 2px;
+        position: relative;
+        overflow: hidden;
+        display: flex;
+        align-items: flex-end;
+        padding: 26px;
+      }
+      .framecard .y {
+        font-family: "Unbounded";
+        font-size: 52px;
+        color: var(--gold);
+        font-weight: 800;
+        position: absolute;
+        top: 34px;
+        left: 34px;
+      }
+      .framecard .yl {
+        position: absolute;
+        top: 96px;
+        left: 36px;
+        font-size: 11px;
+        letter-spacing: 2px;
+        color: #8fa39b;
+        font-weight: 600;
+      }
+      .framecard .cap {
+        color: #cdd6d0;
+        font-size: 13px;
+      }
+      /* exhibitions */
+      .exgrid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+        margin-top: 40px;
+      }
+      .exgrid3 {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+        margin-top: 40px;
+      }
+      .ex {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 2px;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+      }
+      .ex .ph {
+        height: 180px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #ffffff59;
+        font-family: "Lora";
+        font-size: 30px;
+        position: relative;
+      }
+      .ex .badge {
+        position: absolute;
+        top: 12px;
+        left: 12px;
+        background: var(--terra);
+        color: #fff;
+        font-size: 10px;
+        font-weight: 700;
+        letter-spacing: 1px;
+        padding: 5px 10px;
+        border-radius: 2px;
+      }
+      .ex .body {
+        padding: 18px 18px 22px;
+      }
+      .ex .t {
+        font-family: "Lora";
+        font-size: 19px;
+        font-weight: 600;
+        line-height: 1.2;
+      }
+      .ex .d {
+        font-size: 13.5px;
+        color: #4a453d;
+        margin-top: 8px;
+        min-height: 38px;
+      }
+      .ex .more {
+        font-size: 13px;
+        font-weight: 700;
+        color: var(--terra);
+        margin-top: 14px;
+        display: inline-block;
+      }
+      /* dark grotto */
+      .dark {
+        background: var(--marine);
+        color: #fff;
+      }
+      .dark h2 {
+        color: #fff;
+      }
+      .dark p {
+        color: #cdd6d0;
+      }
+      /* visit */
+      .hours {
+        width: 100%;
+        border-collapse: collapse;
+      }
+      .hours td {
+        padding: 14px 0;
+        border-bottom: 1px solid var(--line);
+        font-size: 15px;
+        font-weight: 600;
+      }
+      .hours td:last-child {
+        text-align: right;
+      }
+      .vihid {
+        color: var(--terra);
+      }
+      .tickets {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        margin-top: 8px;
+      }
+      .tk {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 2px;
+        padding: 18px 22px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 16px;
+      }
+      .tk .n {
+        font-weight: 700;
+        font-size: 15px;
+      }
+      .tk .s {
+        font-size: 12.5px;
+        color: var(--muted);
+        margin-top: 2px;
+      }
+      .tk .p {
+        font-family: "Unbounded";
+        font-weight: 800;
+        font-size: 18px;
+        white-space: nowrap;
+      }
+      .tk .p.free {
+        color: var(--terra);
+      }
+      .infogrid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+        margin-top: 36px;
+      }
+      .info {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 2px;
+        padding: 24px;
+      }
+      .info h3 {
+        font-family: "Manrope";
+        font-weight: 700;
+        font-size: 16px;
+        margin-top: 14px;
+      }
+      .info p {
+        font-size: 13px;
+        color: var(--muted);
+        margin-top: 8px;
+      }
+      .dot {
+        width: 34px;
+        height: 34px;
+        border: 1.4px solid var(--terra);
+        border-radius: 50%;
+      }
+      .map {
+        background: linear-gradient(160deg, #1d3d35, #0f241f);
+        min-height: 240px;
+        border-radius: 2px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        color: #fff;
+      }
+      .map .pin {
+        width: 14px;
+        height: 14px;
+        background: var(--terra);
+        border-radius: 50%;
+        margin-bottom: 14px;
+      }
+      /* timeline */
+      .tl {
+        margin-top: 30px;
+        border-left: 2px solid var(--line);
+        padding-left: 26px;
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+      }
+      .tl div {
+        font-size: 15px;
+      }
+      .tl b {
+        font-family: "Unbounded";
+        color: var(--terra);
+        font-weight: 700;
+        margin-right: 12px;
+      }
+      /* team */
+      .team {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 22px;
+        margin-top: 36px;
+      }
+      .member {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 2px;
+        padding: 22px;
+      }
+      .member .av {
+        width: 52px;
+        height: 52px;
+        border-radius: 50%;
+        background: linear-gradient(160deg, #5d7a4a, #34502f);
+        margin-bottom: 14px;
+      }
+      .member .nm {
+        font-weight: 700;
+        font-size: 16px;
+      }
+      .member .ro {
+        font-size: 13px;
+        color: var(--muted);
+        margin-top: 4px;
+      }
+      /* footer */
+      footer {
+        background: var(--ink);
+        color: #d9d3c7;
+        padding: 64px 0 40px;
+      }
+      .fgrid {
+        display: grid;
+        grid-template-columns: 1.4fr 1fr 1fr 1fr;
+        gap: 40px;
+      }
+      footer h4 {
+        font-family: "Manrope";
+        color: var(--gold);
+        font-size: 11px;
+        letter-spacing: 2px;
+        margin-bottom: 18px;
+      }
+      footer .col a,
+      footer .col div {
+        display: block;
+        font-size: 14px;
+        margin-bottom: 10px;
+        color: #d9d3c7;
+      }
+      .fbrand b {
+        font-family: "Unbounded";
+        font-size: 28px;
+        color: #fff;
+        letter-spacing: 1px;
+      }
+      .fbrand p {
+        color: #9c968c;
+        font-size: 13px;
+        margin-top: 12px;
+      }
+      .fbot {
+        border-top: 1px solid #34302a;
+        margin-top: 40px;
+        padding-top: 22px;
+        display: flex;
+        justify-content: space-between;
+        font-size: 12px;
+        color: #7c766c;
+      }
+      .reveal {
+      }
+      .js-anim .reveal {
+        opacity: 0;
+        transform: translateY(24px);
+        transition:
+          opacity 0.7s,
+          transform 0.7s;
+      }
+      .js-anim .reveal.in {
+        opacity: 1;
+        transform: none;
+      }
+      @media (max-width: 900px) {
+        .grid2,
+        .exgrid,
+        .exgrid3,
+        .infogrid,
+        .team,
+        .fgrid {
+          grid-template-columns: 1fr;
+        }
+        .hero h1 {
+          font-size: 38px;
+        }
+        .links {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="ribbon">
+      <div class="wrap">
+        <span>Ср, Чт 11:00–17:00 · Пт–Нд 11:00–18:00 · вул. Софіївська, 5а, Одеса</span
+        ><a href="vizyt.html">Години роботи та квитки</a>
+      </div>
+    </div>
+    <nav>
+      <div class="wrap">
+        <a class="brand" href="index.html"
+          ><b>ОНХМ</b><span>ODESA NATIONAL FINE ARTS MUSEUM</span></a
+        >
+        <div class="links">
+          <a href="about.html" class="">Про музей</a><a href="vystavky.html" class="">Виставки</a
+          ><a href="vizyt.html" class="active">Візит</a
+          ><a class="btn" href="https://tickets.ofam.ua/" target="_blank" rel="noopener"
+            >Придбати квитки</a
+          >
+        </div>
+      </div>
+    </nav>
+    <header class="hero" style="padding: 80px 0 60px">
+      <div class="wrap">
+        <div class="eyebrow" style="color: var(--gold)">
+          <span style="background: var(--gold)"></span>Плануємо візит
+        </div>
+        <h1 style="margin-top: 18px; font-size: 46px">Візит</h1>
+        <p class="tag">Години роботи, квитки та адреса. Ми у самому центрі Одеси.</p>
+      </div>
+    </header>
+    <section>
+      <div class="wrap grid2">
+        <div class="reveal">
+          <h2 style="font-size: 30px">Години роботи</h2>
+          <table class="hours" style="margin-top: 24px">
+            <tr>
+              <td>Понеділок, Вівторок</td>
+              <td class="vihid">вихідні</td>
+            </tr>
+            <tr>
+              <td>Середа, Четвер</td>
+              <td>11:00 – 17:00</td>
+            </tr>
+            <tr>
+              <td>Пʼятниця, Субота, Неділя</td>
+              <td>11:00 – 18:00</td>
+            </tr>
+          </table>
+          <p style="margin-top: 18px; font-size: 13px; color: var(--muted)">
+            вул. Софіївська, 5а · +380 48 723 72 87 · info@ofam.ua
+          </p>
+        </div>
+        <div class="reveal">
+          <h2 style="font-size: 30px">Квитки</h2>
+          <div class="tickets">
+            <div class="tk">
+              <div>
+                <div class="n">Вхідний квиток</div>
+                <div class="s">доступ до всіх поточних виставок</div>
+              </div>
+              <div class="p">200 ₴</div>
+            </div>
+            <div class="tk">
+              <div>
+                <div class="n">Лекція</div>
+                <div class="s">вартість відвідування однієї лекції</div>
+              </div>
+              <div class="p">200 ₴</div>
+            </div>
+            <div class="tk">
+              <div>
+                <div class="n">Збірна екскурсія</div>
+                <div class="s">виставками або гротом, за 1 особу</div>
+              </div>
+              <div class="p">150 ₴</div>
+            </div>
+          </div>
+          <a
+            class="btn"
+            style="margin-top: 18px"
+            href="https://tickets.ofam.ua/"
+            target="_blank"
+            rel="noopener"
+            >Придбати квитки онлайн</a
+          >
+        </div>
+      </div>
+    </section>
+    <section class="reveal" style="background: var(--paper2)">
+      <div class="wrap">
+        <div class="map" style="min-height: 200px">
+          <div class="pin"></div>
+          <div style="font-weight: 700; font-size: 18px">вул. Софіївська, 5а</div>
+          <div style="color: #cdd6d0; font-size: 13px; margin-top: 6px">
+            Одеса · історичний центр
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer>
+      <div class="wrap">
+        <div class="fgrid">
+          <div class="fbrand">
+            <b>ОНХМ</b>
+            <p>Зберігаємо та популяризуємо<br />художні скарби України.</p>
+            <p style="margin-top: 18px; color: #b6b0a4">
+              Пн, Вт - вихідні<br />Ср, Чт - 11:00-17:00<br />Пт - Нд - 11:00-18:00
+            </p>
+          </div>
+          <div class="col">
+            <h4>МУЗЕЙ</h4>
+            <a href="index.html">Головна</a><a href="about.html">Про музей</a
+            ><a href="vystavky.html">Виставки</a><a href="vizyt.html">Візит</a>
+          </div>
+          <div class="col">
+            <h4>ОНЛАЙН</h4>
+            <a href="http://collection.ofam.ua/" target="_blank" rel="noopener">Онлайн каталог</a
+            ><a href="http://archive.ofam.ua/" target="_blank" rel="noopener">Архів</a
+            ><a href="https://store.ofam.ua/" target="_blank" rel="noopener">Магазин</a>
+          </div>
+          <div class="col">
+            <h4>КОНТАКТИ</h4>
+            <div>вул. Софіївська, 5а</div>
+            <div>Одеса, Україна</div>
+            <a href="tel:+380487237287">+380 48 723 72 87</a
+            ><a href="mailto:info@ofam.ua">info@ofam.ua</a>
+          </div>
+        </div>
+        <div class="fbot">
+          <span>© 1899-2026 Одеський національний художній музей</span
+          ><span>концепт-редизайн · навчальна робота</span>
+        </div>
+      </div>
+    </footer>
+    <script>
+      document.documentElement.classList.add("js-anim");
+      var io = new IntersectionObserver(
+        function (es) {
+          es.forEach(function (e) {
+            if (e.isIntersecting) e.target.classList.add("in");
+          });
+        },
+        { threshold: 0.12 },
+      );
+      document.querySelectorAll(".reveal").forEach(function (el) {
+        io.observe(el);
+      });
+      setTimeout(function () {
+        document.querySelectorAll(".reveal:not(.in)").forEach(function (el) {
+          el.classList.add("in");
+        });
+      }, 1600);
+    </script>
+  </body>
+</html>
